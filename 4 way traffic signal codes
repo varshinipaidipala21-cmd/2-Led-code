@@ -1,0 +1,84 @@
+#define R1 13
+#define Y1 12
+#define G1 11
+
+#define R2 10
+#define Y2 9
+#define G2 8
+
+#define R3 7
+#define Y3 6
+#define G3 5
+
+#define R4 4
+#define Y4 3
+#define G4 2
+
+void setup()
+{
+  pinMode(R1, OUTPUT);
+  pinMode(Y1, OUTPUT);
+  pinMode(G1, OUTPUT);
+
+  pinMode(R2, OUTPUT);
+  pinMode(Y2, OUTPUT);
+  pinMode(G2, OUTPUT);
+
+  pinMode(R3, OUTPUT);
+  pinMode(Y3, OUTPUT);
+  pinMode(G3, OUTPUT);
+
+  pinMode(R4, OUTPUT);
+  pinMode(Y4, OUTPUT);
+  pinMode(G4, OUTPUT);
+}
+
+void loop()
+{
+  // ROAD 1
+  digitalWrite(R1, LOW);
+  digitalWrite(G1, HIGH);
+  digitalWrite(R2, HIGH);
+  digitalWrite(R3, HIGH);
+  digitalWrite(R4, HIGH);
+  delay(3000);
+
+  digitalWrite(G1, LOW);
+  digitalWrite(Y1, HIGH);
+  delay(1000);
+  digitalWrite(Y1, LOW);
+  digitalWrite(R1, HIGH);
+
+  // ROAD 2
+  digitalWrite(R2, LOW);
+  digitalWrite(G2, HIGH);
+  delay(3000);
+
+  digitalWrite(G2, LOW);
+  digitalWrite(Y2, HIGH);
+  delay(1000);
+  digitalWrite(Y2, LOW);
+  digitalWrite(R2, HIGH);
+
+  // ROAD 3
+  digitalWrite(R3, LOW);
+  digitalWrite(G3, HIGH);
+  delay(3000);
+
+  digitalWrite(G3, LOW);
+  digitalWrite(Y3, HIGH);
+  delay(1000);
+  digitalWrite(Y3, LOW);
+  digitalWrite(R3, HIGH);
+
+  // ROAD 4
+  digitalWrite(R4, LOW);
+  digitalWrite(G4, HIGH);
+  delay(3000);
+
+  digitalWrite(G4, LOW);
+  digitalWrite(Y4, HIGH);
+  delay(1000);
+  digitalWrite(Y4, LOW);
+  digitalWrite(R4, HIGH);
+}
